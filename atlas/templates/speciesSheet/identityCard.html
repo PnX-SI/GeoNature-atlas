@@ -140,8 +140,9 @@
                                                     <td>{{ child.lb_nom }}</td>
                                                     {% if configuration.PROTECTION %}
                                                         <td>
-                                                            {% if child.protection != None %}
-                                                                <a href="https://inpn.mnhn.fr/espece/cd_nom/{{ taxon.taxonSearch.cd_ref }}/tab/statut" target="_blank">
+                                                            {% if child.protection %}
+                                                                <a
+                                                                    href="https://inpn.mnhn.fr/espece/cd_nom/{{ child.cd_ref }}/tab/statut" target="_blank">
                                                                     <img class="caractEspece" width="130px"
                                                                          src="{{ url_for('static', filename='custom/images/protected.png') }}"
                                                                          data-bs-toggle="tooltip"
